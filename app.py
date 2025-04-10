@@ -2,7 +2,7 @@ from flask import Flask, request, jsonify
 from flask_restful import Resource, Api, marshal_with, fields
 from flask_sqlalchemy import SQLAlchemy
 from flask_cors import CORS
-
+import os
 
 app = Flask(__name__)
 api = Api(app)
@@ -10,6 +10,11 @@ CORS(app)
 
 app.config["SQLALCHEMY_DATABASE_URI"] = "sqlite:///vetClinics.db"
 db = SQLAlchemy(app)
+
+
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=int(os.environ.get("PORT", 5000)))
+
 
 
 # Store all the clinics' info in English

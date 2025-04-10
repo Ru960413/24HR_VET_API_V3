@@ -1,2 +1,25 @@
-env
-.vscode
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# VSCode
+.vscode/
+
+# macOS 系統文件
+.DS_Store
+
+# 資料庫檔案
+*.db
+
+# 環境設定
+.env
+*.env
+
+# Python 虛擬環境
+venv/
+env/
+
+# 其他不想被追蹤的東西（依需要添加）
+# *.log
+# *.sqlite3
